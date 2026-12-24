@@ -9,7 +9,7 @@
 
 ## 赞助商
 
-<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>提供 ChatGPT Plus、Pro 和 Go 代充、Codex credits 充值，以及 Codex 和 Claude 登录验证技术支持。</td></tr></table>
+<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>AI代充源头，提供 ChatGPT Plus、Pro 和 Go 代充、Codex credits 充值，以及 Codex 和 Claude 登录验证技术支持。</td></tr></table>
 
 ## 项目简介
 
