@@ -13,7 +13,7 @@
 
 ## Overview
 
-Spiritual Spell organizes LLM red teaming resources by purpose, covering introductory guides, model jailbreak materials, system prompts, and skill packages. Browse the structure or use the links below.
+Spiritual Spell is an index of large language model red teaming resources organized by purpose, provider, product and model version. It brings together Push Prompt fundamentals and the five-level LNI-Tutor course, model-grouped jailbreak guides, prompts and configuration notes, system prompts organized by provider, and skill resources such as Claude Skills and MiniMax strategy packs. Model resources cover Anthropic's Claude, Claude Code, Fable, Haiku, Opus and Sonnet; OpenAI's ChatGPT and o3; Google's Gemini, Gemini Web App, Antigravity, Jules and Portraits; xAI's Grok; and other models including Accio AI, ASI1, Beam, Canva AI, DeepSeek, Ember-1, ERNIE, EXAONE, Falcon 3, GLM, HY3, IGENIUS, Indus, Inkling, KIMI, Laguna S2.1, LLAMA TULU 3, Longcat AI, Mercury, MiniMax, Mirothinker, Mistral, Muse Spark, Muse Wonder, OLMo 3, Palmyra x5, Perceptron, Pi-AI Inflection 3, Qwen, Ring, StepFun and Xiaomi MiMo. The collection also includes third-party platform resources for Perplexity, Amazon Rufus and POE Bots. Use the repository structure or quick links below to browse category READMEs and related files by topic, provider and product.
 
 ## Repository Structure
 

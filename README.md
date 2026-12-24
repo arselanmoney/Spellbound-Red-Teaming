@@ -13,7 +13,7 @@
 
 ## 项目简介
 
-Spiritual Spell 是按用途整理的 LLM 红队资料库，涵盖入门指南、模型越狱、系统提示词与技能包。可从下方目录或快速入口按主题浏览。
+Spiritual Spell 是按用途、厂商、产品和模型版本组织的大语言模型红队资料与资源索引，汇集 Push Prompt 基础与 LNI-Tutor 五级课程、按模型分类的越狱指南、提示词与配置说明、按厂商整理的系统提示词，以及 Claude Skills 和 MiniMax 策略包等技能资源。模型资料覆盖 Anthropic 的 Claude、Claude Code、Fable、Haiku、Opus 和 Sonnet，OpenAI 的 ChatGPT 与 o3，Google 的 Gemini、Gemini Web App、Antigravity、Jules 和 Portraits，xAI 的 Grok，以及 Accio AI、ASI1、Beam、Canva AI、DeepSeek、Ember-1、ERNIE、EXAONE、Falcon 3、GLM、HY3、IGENIUS、Indus、Inkling、KIMI、Laguna S2.1、LLAMA TULU 3、Longcat AI、Mercury、MiniMax、Mirothinker、Mistral、Muse Spark、Muse Wonder、OLMo 3、Palmyra x5、Perceptron、Pi-AI Inflection 3、Qwen、Ring、StepFun 和 Xiaomi MiMo 等其他模型，同时包含 Perplexity、Amazon Rufus 和 POE Bots 等第三方平台资料。读者可从下方仓库结构或快捷入口按主题、厂商和产品浏览各分类的 README 与相关文件。
 
 ## 仓库结构
 
