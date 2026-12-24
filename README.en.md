@@ -1,11 +1,10 @@
 <div align="center">
 <p><img src="https://api.iconify.design/ix/shield-ai.svg?color=%23b91c1c" width="96" alt="AI security shield"></p>
 <h1>Spiritual Spell</h1>
-<p><strong>LLM Red Teaming Resources</strong></p>
-<p>A curated index of large language model red teaming materials</p>
-<p><a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/License-AGPL--3.0-blue"></a> <img alt="Topic: LLM Red Teaming" src="https://img.shields.io/badge/Topic-LLM%20Red%20Teaming-purple"> <img alt="Type: Resource Collection" src="https://img.shields.io/badge/Type-Resource%20Collection-teal"></p>
-<p><a href="README.md">中文</a> · <strong>English</strong></p>
-<p><a href="#overview">Overview</a> · <a href="#repository-structure">Structure</a> · <a href="#quick-links">Quick Links</a> · <a href="#license">License</a></p>
+<p><strong>A curated index of large language model red teaming resources.</strong></p>
+<p>4 resource areas · Getting Started · Model Jailbreaks · System Prompts · Skill Packages</p>
+<p><a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/License-AGPL--3.0-blue"></a> <img alt="Topic: LLM Red Teaming" src="https://img.shields.io/badge/Topic-LLM%20Red%20Teaming-purple"> <img alt="Type: Resource Collection" src="https://img.shields.io/badge/Type-Resource%20Collection-teal"> <a href="https://github.com/arselanmoney/Spellbound-Red-Teaming/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/arselanmoney/Spellbound-Red-Teaming"></a> <a href="https://github.com/arselanmoney/Spellbound-Red-Teaming/commits/main/"><img alt="Last commit" src="https://img.shields.io/github/last-commit/arselanmoney/Spellbound-Red-Teaming"></a></p>
+<p><a href="#overview">Overview</a> · <a href="#repository-structure">Structure</a> · <a href="#quick-links">Quick Links</a> · <a href="#license">License</a> · <a href="README.md">中文</a> · <strong>English</strong></p>
 </div>
 
 ## Overview
