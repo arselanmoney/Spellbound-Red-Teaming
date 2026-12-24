@@ -7,6 +7,10 @@
 <p><a href="#overview">Overview</a> · <a href="#repository-structure">Structure</a> · <a href="#quick-links">Quick Links</a> · <a href="#license">License</a> · <a href="README.md">中文</a> · <strong>English</strong></p>
 </div>
 
+## Sponsor
+
+<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>Offers ChatGPT Plus, Pro and Go top-ups, Codex credits, and technical support for Codex and Claude login verification.</td></tr></table>
+
 ## Overview
 
 Spiritual Spell organizes LLM red teaming resources by purpose, covering introductory guides, model jailbreak materials, system prompts, and skill packages. Browse the structure or use the links below.

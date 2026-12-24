@@ -7,6 +7,10 @@
 <p><a href="#项目简介">项目简介</a> · <a href="#仓库结构">仓库结构</a> · <a href="#快速入口">快速入口</a> · <a href="#许可证">许可证</a> · <strong>中文</strong> · <a href="README.en.md">English</a></p>
 </div>
 
+## 赞助商
+
+<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>提供 ChatGPT Plus、Pro 和 Go 代充、Codex credits 充值，以及 Codex 和 Claude 登录验证技术支持。</td></tr></table>
+
 ## 项目简介
 
 Spiritual Spell 是按用途整理的 LLM 红队资料库，涵盖入门指南、模型越狱、系统提示词与技能包。可从下方目录或快速入口按主题浏览。
