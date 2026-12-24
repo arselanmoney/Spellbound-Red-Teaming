@@ -9,7 +9,7 @@
 
 ## Sponsor
 
-<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>Offers ChatGPT Plus, Pro and Go top-ups, Codex credits, and technical support for Codex and Claude login verification.</td></tr></table>
+<table><tr><td><a href="https://xbrain.win"><img src="https://xbrain.win/media/site/xbrain/icon.webp" width="96" alt="xbrain商城"></a></td><td><a href="https://xbrain.win">xbrain商城</a><br>AI top-up source. Offers ChatGPT Plus, Pro and Go top-ups, Codex credits, and technical support for Codex and Claude login verification.</td></tr></table>
 
 ## Overview
 
